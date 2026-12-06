@@ -1,0 +1,18 @@
+{
+    "threshold": 0.5026434063911438,
+    "validation_f1": 0.8118766999093382,
+    "test_accuracy": 0.83025,
+    "test_precision": 0.7898200965335673,
+    "test_recall": 0.9,
+    "test_f1": 0.8413180649684505,
+    "confusion_matrix": [
+        [
+            1521,
+            479
+        ],
+        [
+            200,
+            1800
+        ]
+    ]
+}
